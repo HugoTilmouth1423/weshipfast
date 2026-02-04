@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WeShipFast — From Idea to Production in Weeks</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              50: '#f0fdf4',
+              100: '#dcfce7',
+              500: '#22c55e',
+              600: '#16a34a',
+              700: '#15803d',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    .gradient-text {
+      background: linear-gradient(135deg, #22c55e 0%, #3b82f6 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    .hero-gradient {
+      background: radial-gradient(ellipse 80% 50% at 50% -20%, rgba(34, 197, 94, 0.15), transparent);
+    }
+  </style>
+</head>
+<body class="font-sans bg-zinc-950 text-white antialiased">
+  
+  <!-- Nav -->
+  <nav class="fixed top-0 w-full z-50 bg-zinc-950/80 backdrop-blur-md border-b border-zinc-800/50">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+      <div class="flex items-center gap-2">
+        <span class="text-2xl">🚀</span>
+        <span class="font-bold text-xl">WeShipFast</span>
+      </div>
+      <div class="hidden md:flex items-center gap-8 text-sm text-zinc-400">
+        <a href="#how" class="hover:text-white transition">How it works</a>
+        <a href="#pricing" class="hover:text-white transition">Pricing</a>
+        <a href="#founders" class="hover:text-white transition">Founders</a>
+      </div>
+      <a href="#contact" class="bg-white text-zinc-950 px-4 py-2 rounded-lg font-medium text-sm hover:bg-zinc-200 transition">
+        Get Started
+      </a>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero-gradient pt-32 pb-20 px-6">
+    <div class="max-w-4xl mx-auto text-center">
+      <div class="inline-flex items-center gap-2 bg-zinc-800/50 border border-zinc-700/50 rounded-full px-4 py-1.5 text-sm text-zinc-300 mb-8">
+        <span class="w-2 h-2 bg-green-500 rounded-full animate-pulse"></span>
+        Now accepting projects for Q1 2026
+      </div>
+      
+      <h1 class="text-5xl md:text-7xl font-bold tracking-tight mb-6">
+        From <span class="gradient-text">vibe code</span> to<br>production-ready
+      </h1>
+      
+      <p class="text-xl text-zinc-400 max-w-2xl mx-auto mb-10">
+        We're founders who've built and scaled real products. We turn your idea — or your AI prototype — into a scalable system that actually works.
+      </p>
+      
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+        <a href="#contact" class="w-full sm:w-auto bg-white text-zinc-950 px-8 py-4 rounded-xl font-semibold text-lg hover:bg-zinc-200 transition">
+          Start Your Project →
+        </a>
+        <a href="#how" class="w-full sm:w-auto border border-zinc-700 px-8 py-4 rounded-xl font-semibold text-lg hover:bg-zinc-800 transition">
+          See How It Works
+        </a>
+      </div>
+      
+      <div class="mt-16 flex flex-wrap items-center justify-center gap-8 text-zinc-500 text-sm">
+        <div class="flex items-center gap-2">
+          <svg class="w-5 h-5 text-green-500" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg>
+          Fixed-price projects
+        </div>
+        <div class="flex items-center gap-2">
+          <svg class="w-5 h-5 text-green-500" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg>
+          4-8 week delivery
+        </div>
+        <div class="flex items-center gap-2">
+          <svg class="w-5 h-5 text-green-500" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg>
+          Founder-led builds
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Logos/Social Proof -->
+  <section class="py-16 px-6 border-y border-zinc-800/50">
+    <div class="max-w-6xl mx-auto">
+      <p class="text-center text-zinc-500 text-sm mb-8">Products we've built have been used by</p>
+      <div class="flex flex-wrap items-center justify-center gap-12 opacity-50">
+        <span class="text-2xl font-bold text-zinc-400">ChargedUp</span>
+        <span class="text-2xl font-bold text-zinc-400">Qudini</span>
+        <span class="text-2xl font-bold text-zinc-400">ServedUp</span>
+        <span class="text-2xl font-bold text-zinc-400">Founders Capital</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Problem/Solution -->
+  <section id="how" class="py-24 px-6">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center mb-16">
+        <h2 class="text-4xl font-bold mb-4">The problem with building products</h2>
+        <p class="text-zinc-400 text-lg max-w-2xl mx-auto">
+          You can vibe code an MVP in a weekend. But turning that into something that scales? That's where founders fail.
+        </p>
+      </div>
+      
+      <div class="grid md:grid-cols-2 gap-8">
+        <div class="bg-zinc-900/50 border border-zinc-800 rounded-2xl p-8">
+          <div class="text-red-500 text-4xl mb-4">😰</div>
+          <h3 class="text-xl font-semibold mb-3">The DIY Trap</h3>
+          <ul class="space-y-3 text-zinc-400">
+            <li class="flex items-start gap-2">
+              <span class="text-red-500">✗</span>
+              Months spent learning frameworks
+            </li>
+            <li class="flex items-start gap-2">
+              <span class="text-red-500">✗</span>
+              Technical debt from day one
+            </li>
+            <li class="flex items-start gap-2">
+              <span class="text-red-500">✗</span>
+              No idea how to scale
+            </li>
+            <li class="flex items-start gap-2">
+              <span class="text-red-500">✗</span>
+              Security vulnerabilities everywhere
+            </li>
+          </ul>
+        </div>
+        
+        <div class="bg-gradient-to-br from-green-950/50 to-zinc-900/50 border border-green-800/50 rounded-2xl p-8">
+          <div class="text-green-500 text-4xl mb-4">🚀</div>
+          <h3 class="text-xl font-semibold mb-3">The WeShipFast Way</h3>
+          <ul class="space-y-3 text-zinc-300">
+            <li class="flex items-start gap-2">
+              <span class="text-green-500">✓</span>
+              Production-ready in weeks
+            </li>
+            <li class="flex items-start gap-2">
+              <span class="text-green-500">✓</span>
+              Built for scale from the start
+            </li>
+            <li class="flex items-start gap-2">
+              <span class="text-green-500">✓</span>
+              Battle-tested architecture
+            </li>
+            <li class="flex items-start gap-2">
+              <span class="text-green-500">✓</span>
+              You own everything
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process -->
+  <section class="py-24 px-6 bg-zinc-900/30">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center mb-16">
+        <h2 class="text-4xl font-bold mb-4">How it works</h2>
+        <p class="text-zinc-400 text-lg">From idea to shipped product in three phases</p>
+      </div>
+      
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="text-center">
+          <div class="w-16 h-16 bg-zinc-800 rounded-2xl flex items-center justify-center text-2xl mx-auto mb-6">1</div>
+          <h3 class="text-xl font-semibold mb-3">Discovery</h3>
+          <p class="text-zinc-400">We dive deep into your idea, define the scope, and create a technical blueprint. You get a fixed quote — no surprises.</p>
+        </div>
+        
+        <div class="text-center">
+          <div class="w-16 h-16 bg-zinc-800 rounded-2xl flex items-center justify-center text-2xl mx-auto mb-6">2</div>
+          <h3 class="text-xl font-semibold mb-3">Build</h3>
+          <p class="text-zinc-400">We build fast with Next.js, Supabase, and Vercel. Weekly demos. You're involved every step but we do the heavy lifting.</p>
+        </div>
+        
+        <div class="text-center">
+          <div class="w-16 h-16 bg-zinc-800 rounded-2xl flex items-center justify-center text-2xl mx-auto mb-6">3</div>
+          <h3 class="text-xl font-semibold mb-3">Ship</h3>
+          <p class="text-zinc-400">We deploy, document, and hand over. You get the code, the infrastructure, and optional ongoing support.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section id="pricing" class="py-24 px-6">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center mb-16">
+        <h2 class="text-4xl font-bold mb-4">Transparent pricing</h2>
+        <p class="text-zinc-400 text-lg">Fixed-price projects. No hourly billing. No scope creep surprises.</p>
+      </div>
+      
+      <div class="grid md:grid-cols-3 gap-8">
+        <!-- Kickstart -->
+        <div class="bg-zinc-900/50 border border-zinc-800 rounded-2xl p-8">
+          <h3 class="text-lg font-medium text-zinc-400 mb-2">Kickstart</h3>
+          <div class="text-4xl font-bold mb-4">£25,000</div>
+          <p class="text-zinc-400 mb-6">Perfect for validating your idea with a working MVP</p>
+          <ul class="space-y-3 text-sm text-zinc-300 mb-8">
+            <li class="flex items-start gap-2">
+              <span class="text-green-500">✓</span>
+              4-week delivery
+            </li>
+            <li class="flex items-start gap-2">
+              <span class="text-green-500">✓</span>
+              Core feature set
+            </li>
+            <li class="flex items-start gap-2">
+              <span class="text-green-500">✓</span>
+              Authentication & payments
+            </li>
+            <li class="flex items-start gap-2">
+              <span class="text-green-500">✓</span>
+              Basic admin dashboard
+            </li>
+            <li class="flex items-start gap-2">
+              <span class="text-green-500">✓</span>
+              Deployed to production
+            </li>
+          </ul>
+          <a href="#contact" class="block w-full text-center border border-zinc-700 py-3 rounded-lg font-medium hover:bg-zinc-800 transition">
+            Get Started
+          </a>
+        </div>
+        
+        <!-- Scale-Ready -->
+        <div class="bg-gradient-to-br from-green-950/30 to-zinc-900/50 border border-green-700/50 rounded-2xl p-8 relative">
+          <div class="absolute -top-3 left-1/2 -translate-x-1/2 bg-green-600 text-xs font-semibold px-3 py-1 rounded-full">
+            MOST POPULAR
+          </div>
+          <h3 class="text-lg font-medium text-zinc-400 mb-2">Scale-Ready</h3>
+          <div class="text-4xl font-bold mb-4">£75,000</div>
+          <p class="text-zinc-400 mb-6">Production-grade system built to handle real growth</p>
+          <ul class="space-y-3 text-sm text-zinc-300 mb-8">
+            <li class="flex items-start gap-2">
+              <span class="text-green-500">✓</span>
+              8-week delivery
+            </li>
+            <li class="flex items-start gap-2">
+              <span class="text-green-500">✓</span>
+              Full feature set
+            </li>
+            <li class="flex items-start gap-2">
+              <span class="text-green-500">✓</span>
+              Advanced auth & RBAC
+            </li>
+            <li class="flex items-start gap-2">
+              <span class="text-green-500">✓</span>
+              Full admin dashboard
+            </li>
+            <li class="flex items-start gap-2">
+              <span class="text-green-500">✓</span>
+              API integrations
+            </li>
+            <li class="flex items-start gap-2">
+              <span class="text-green-500">✓</span>
+              Analytics & monitoring
+            </li>
+            <li class="flex items-start gap-2">
+              <span class="text-green-500">✓</span>
+              30 days post-launch support
+            </li>
+          </ul>
+          <a href="#contact" class="block w-full text-center bg-white text-zinc-950 py-3 rounded-lg font-medium hover:bg-zinc-200 transition">
+            Get Started
+          </a>
+        </div>
+        
+        <!-- Enterprise -->
+        <div class="bg-zinc-900/50 border border-zinc-800 rounded-2xl p-8">
+          <h3 class="text-lg font-medium text-zinc-400 mb-2">Enterprise</h3>
+          <div class="text-4xl font-bold mb-4">£150k+</div>
+          <p class="text-zinc-400 mb-6">Complex systems with custom requirements</p>
+          <ul class="space-y-3 text-sm text-zinc-300 mb-8">
+            <li class="flex items-start gap-2">
+              <span class="text-green-500">✓</span>
+              Custom timeline
+            </li>
+            <li class="flex items-start gap-2">
+              <span class="text-green-500">✓</span>
+              Unlimited features
+            </li>
+            <li class="flex items-start gap-2">
+              <span class="text-green-500">✓</span>
+              Custom integrations
+            </li>
+            <li class="flex items-start gap-2">
+              <span class="text-green-500">✓</span>
+              Multi-tenant architecture
+            </li>
+            <li class="flex items-start gap-2">
+              <span class="text-green-500">✓</span>
+              Dedicated support
+            </li>
+            <li class="flex items-start gap-2">
+              <span class="text-green-500">✓</span>
+              Ongoing maintenance
+            </li>
+          </ul>
+          <a href="#contact" class="block w-full text-center border border-zinc-700 py-3 rounded-lg font-medium hover:bg-zinc-800 transition">
+            Let's Talk
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Founders -->
+  <section id="founders" class="py-24 px-6 bg-zinc-900/30">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center mb-16">
+        <h2 class="text-4xl font-bold mb-4">Built by founders, for founders</h2>
+        <p class="text-zinc-400 text-lg">We're not a dev shop. We've built and scaled real products.</p>
+      </div>
+      
+      <div class="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+        <!-- Hugo -->
+        <div class="bg-zinc-900/50 border border-zinc-800 rounded-2xl p-8">
+          <div class="w-20 h-20 bg-zinc-800 rounded-full mb-6 flex items-center justify-center text-3xl">👤</div>
+          <h3 class="text-xl font-semibold mb-1">Hugo Tilmouth</h3>
+          <p class="text-green-500 text-sm mb-4">Founder & CEO, ChargedUp</p>
+          <p class="text-zinc-400 text-sm mb-4">
+            Built ChargedUp from zero to 2,000+ stations across the UK. Also founded ServedUp and Founders Capital. Technical founder who ships.
+          </p>
+          <div class="flex gap-4 text-sm text-zinc-500">
+            <span>ChargedUp</span>
+            <span>•</span>
+            <span>ServedUp</span>
+            <span>•</span>
+            <span>Founders Capital</span>
+          </div>
+        </div>
+        
+        <!-- Fraser -->
+        <div class="bg-zinc-900/50 border border-zinc-800 rounded-2xl p-8">
+          <div class="w-20 h-20 bg-zinc-800 rounded-full mb-6 flex items-center justify-center text-3xl">👤</div>
+          <h3 class="text-xl font-semibold mb-1">Fraser Hardy</h3>
+          <p class="text-green-500 text-sm mb-4">Co-founder & CTO, Qudini (Exited)</p>
+          <p class="text-zinc-400 text-sm mb-4">
+            Built Qudini from scratch to acquisition by Verint. Deep expertise in cloud architecture, AWS, and scaling SaaS products.
+          </p>
+          <div class="flex gap-4 text-sm text-zinc-500">
+            <span>Qudini</span>
+            <span>•</span>
+            <span>Verint</span>
+            <span>•</span>
+            <span>Angel Investor</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="contact" class="py-24 px-6">
+    <div class="max-w-3xl mx-auto text-center">
+      <h2 class="text-4xl font-bold mb-4">Ready to ship?</h2>
+      <p class="text-zinc-400 text-lg mb-8">
+        Tell us about your project. We'll get back within 24 hours with a free assessment.
+      </p>
+      
+      <form class="bg-zinc-900/50 border border-zinc-800 rounded-2xl p-8 text-left">
+        <div class="grid md:grid-cols-2 gap-6 mb-6">
+          <div>
+            <label class="block text-sm font-medium mb-2">Name</label>
+            <input type="text" class="w-full bg-zinc-800 border border-zinc-700 rounded-lg px-4 py-3 focus:outline-none focus:border-green-500" placeholder="Your name">
+          </div>
+          <div>
+            <label class="block text-sm font-medium mb-2">Email</label>
+            <input type="email" class="w-full bg-zinc-800 border border-zinc-700 rounded-lg px-4 py-3 focus:outline-none focus:border-green-500" placeholder="you@company.com">
+          </div>
+        </div>
+        
+        <div class="mb-6">
+          <label class="block text-sm font-medium mb-2">Budget</label>
+          <select class="w-full bg-zinc-800 border border-zinc-700 rounded-lg px-4 py-3 focus:outline-none focus:border-green-500">
+            <option>£25k - Kickstart</option>
+            <option>£75k - Scale-Ready</option>
+            <option>£150k+ - Enterprise</option>
+            <option>Not sure yet</option>
+          </select>
+        </div>
+        
+        <div class="mb-6">
+          <label class="block text-sm font-medium mb-2">Tell us about your project</label>
+          <textarea rows="4" class="w-full bg-zinc-800 border border-zinc-700 rounded-lg px-4 py-3 focus:outline-none focus:border-green-500" placeholder="What are you building? What stage are you at?"></textarea>
+        </div>
+        
+        <button type="submit" class="w-full bg-white text-zinc-950 py-4 rounded-lg font-semibold text-lg hover:bg-zinc-200 transition">
+          Send Message →
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-12 px-6 border-t border-zinc-800/50">
+    <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4">
+      <div class="flex items-center gap-2">
+        <span class="text-xl">🚀</span>
+        <span class="font-semibold">WeShipFast</span>
+      </div>
+      <p class="text-zinc-500 text-sm">
+        © 2026 WeShipFast. Built with ❤️ in London.
+      </p>
+    </div>
+  </footer>
+
+</body>
+</html>
